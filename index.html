@@ -134,6 +134,7 @@ The development of surgical robotic arms has introduced several benefits to mode
 In conclusion mechanical engineering is essential in enabling precision movement in surgical robotic arms. The use of mechanical engineering in the design of joints, motors and actuators is important in allowing controlled and precise movement in the robotic arms, which is particularly important when working with sensitive and confined areas. Although there are challenges present, such as the use of rigid materials which are less flexible, making it difficult to manoeuvre the robotic arms without causing unnecessary damage. Further advancements in mechanical engineering would allow for the risks of these challenges to be significantly reduced. Hence overall, mechanical engineering plays a vital role in surgical robotic advancements and enabling more precise movement in surgical procedures.
   </pre>
 
+  </div>
   <h3 id="References">References</h3>
 
 <pre class="ex1">
@@ -150,7 +151,6 @@ Smith, S.T. (2018) ‘Precision machine principles and elements’, in Leach, R.
 Tian, H., Zhang, M., Tan, J., Chen, Z. and Chen, G. (2025) ‘Comprehensive stiffness modeling and evaluation of an orthopedic surgical robot for enhanced cutting operation performance’, <i>Biomimetics</i>, 10(6), article 383. Available at: <a href="https://www.mdpi.com/2313-7673/10/6/383">https://www.mdpi.com/2313-7673/10/6/383</a>
 </pre>
 
-</body>
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
@@ -209,25 +209,19 @@ Tian, H., Zhang, M., Tan, J., Chen, Z. and Chen, G. (2025) ‘Comprehensive stif
 <hr>
 
 <script>
-  function displayWordCount(sectionId) {
-    const section = document.getElementById(sectionId);
-    const text = section.textContent;
-    const wordArray = text.trim().split(/\s+/).filter(Boolean);
-    return wordArray.length;
-  }
-
   function displayTotalWordCount() {
-    const IntroductionCount = displayWordCount("Introduction_InText");
-    const DevelopmentCount = displayWordCount("Development_InText");
-    const MechanicalCount = displayWordCount("Mechanical_InText");
-    const BenefitsCount = displayWordCount("Benefits_InText");
-    const ConclusionCount = displayWordCount("Conclusion_InText");
+    const text = document.getElementById("MainArticle").innerText;
+    const wordArray = text.trim().split(/\s+/).filter(Boolean);
+    const totalWordCount = wordArray.length;
 
-    const totalWordCount = IntroductionCount + DevelopmentCount + MechanicalCount + BenefitsCount + ConclusionCount;
-
-    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+    document.getElementById("totalWordCount").innerText =
+      `Total word count: ${totalWordCount}`;
   }
 
   window.addEventListener("load", displayTotalWordCount);
 </script>
+
+  window.addEventListener("load", displayTotalWordCount);
+</script>
+</body>
 </html>
